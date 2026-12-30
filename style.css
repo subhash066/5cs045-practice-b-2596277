@@ -1,0 +1,24 @@
+body {
+    background-color: beige;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    color: green;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card {
+    background-color: white;
+    border: 2px solid green;
+    border-radius: 8px;
+    padding: 16px;
+}
